@@ -137,6 +137,8 @@ llama_target_and_test(test-backend-ops.cpp)
 llama_target_and_test(test-model-load-cancel.cpp  LABEL "model")
 llama_target_and_test(test-autorelease.cpp        LABEL "model")
 
+llama_target_and_test(test-zpu-backend-simple.cpp)
+
 if (NOT GGML_BACKEND_DL)
     # these tests use the backends directly and cannot be built with dynamic loading
     llama_target_and_test(test-barrier.cpp)
